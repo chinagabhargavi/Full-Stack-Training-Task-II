@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+
+    <header>
+        <img src="image.png" alt="Logo" class="logo logo-small">
+        <h1>Employee Login</h1>
+    </header>
+
+    <form class="auth-form" onsubmit="login(); return false;">
+        <label for="loginEmail" class="sr-only">Email</label>
+        <input type="email" id="loginEmail" placeholder="Email">
+
+        <label for="loginPassword" class="sr-only">Password</label>
+        <input type="password" id="loginPassword" placeholder="Password">
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p id="loginMsg"></p>
+
+    <footer>
+        <p>Don't have an account? <a href="register.html">Register</a></p>
+    </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

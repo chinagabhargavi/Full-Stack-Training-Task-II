@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+    <header>
+        <img src="image.png" alt="WorkBridge logo" class="logo">
+        <h1 class="title">Create Employee Account</h1>
+        <p class="subtitle">Join the official employee onboarding system</p>
+    </header>
+
+    <form class="auth-form" onsubmit="register(); return false;">
+        <label for="fullName" class="sr-only">Full Name</label>
+        <input type="text" id="fullName" placeholder="&#128100; Full Name">
+
+        <label for="email" class="sr-only">Email Address</label>
+        <input type="email" id="email" placeholder="&#128231; Email Address">
+
+        <label for="mobile" class="sr-only">Mobile Number</label>
+        <input type="text" id="mobile" placeholder="&#128241; Mobile Number">
+
+        <label for="password" class="sr-only">Password</label>
+        <input type="password" id="password" placeholder="&#128272; Password">
+
+        <label for="role" class="sr-only">Role</label>
+        <select id="role">
+            <option value="">Select Role</option>
+            <option>Developer</option>
+            <option>Tester</option>
+            <option>HR</option>
+            <option>Intern</option>
+        </select>
+
+        <button type="submit">Create Account</button>
+    </form>
+
+    <p id="msg"></p>
+    <p class="form-note">Use a strong password and choose the correct role.</p>
+
+    <footer>
+        <p class="bottom-text">Already have an account? <a href="index.html">Login</a></p>
+    </footer>
+</main>
+
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <h3>✅ Registration Complete</h3>
+        <p>Welcome to WorkBridge — you can now log in.</p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

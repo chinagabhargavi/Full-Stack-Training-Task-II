@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2, #6dd5ed);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+.container {
+    width: 360px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    border-top: 5px solid #667eea;
+}
+
+.title {
+    color: #1f2937;
+    margin-bottom: 5px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.subtitle {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.form-note {
+    color: #4b5563;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 6px rgba(102, 126, 234, 0.4);
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 10px 0 20px;
+    font-size: 14px;
+}
+
+.checkbox input {
+    width: auto;
+    margin-right: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(to right, #5a67d8, #6b46c1);
+    transform: scale(1.02);
+}
+
+.logo {
+    max-width: 220px;
+    height: auto;
+    margin: 0 auto 20px;
+    display: block;
+}
+
+.logo-small {
+    max-width: 60px;
+    margin-bottom: 15px;
+}
+
+#msg,
+#loginMsg {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.bottom-text {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.bottom-text a {
+    color: #6b46c1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.bottom-text a:hover {
+    text-decoration: underline;
+}
+
+.card {
+    background: #bbc3ca;
+    border-left: 5px solid #667eea;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.card h3 {
+    color: #667eea;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Success Popup */
+
+.popup {
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 16px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+}
+
+.popup-content h3 {
+    color: #28a745;
+    margin-bottom: 10px;
+}
+
+.popup-content p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.popup-content button {
+    width: 120px;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.popup-content button:hover {
+    background: linear-gradient(to right, #5a67d8, #6b46c1);
+}
